@@ -13,8 +13,9 @@ st.set_page_config(
 )
 
 # 2. 메인 헤더 세션
-st.title("🚀 Streamlit & GitHub 자동 배포 데모")
-st.caption("GitHub 레포지토리에 푸시하면 Streamlit Community Cloud에서 자동으로 업데이트되는 웹 앱입니다.")
+st.success("🔥 [자동 배포 성공] 실시간으로 코드가 변경되었습니다! 🎉")
+st.title("🎉 실시간으로 웹사이트가 성공적으로 변경되었습니다! 🎉")
+st.caption("GitHub 레포지토리에 푸시하면 Streamlit Community Cloud에서 자동으로 실시간 감지하여 반영합니다.")
 st.markdown("---")
 
 # 3. 사이드바 설정 (사용자 입력 컨트롤)
